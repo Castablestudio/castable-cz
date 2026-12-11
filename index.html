@@ -57,6 +57,7 @@
 .kontakt__radek { display: grid; gap: var(--s-1); padding-bottom: var(--s-5); border-bottom: 1px solid var(--line); }
 .kontakt__radek a { font: var(--display-weight) var(--t-h3)/1.2 var(--font-display); letter-spacing: var(--display-tracking); text-decoration: none; color: var(--ink); }
 .kontakt__radek a:hover { color: var(--action); }
+.kontakt__misto { font: var(--display-weight) var(--t-h3)/1.2 var(--font-display); letter-spacing: var(--display-tracking); color: var(--ink); }
 .form textarea { width: 100%; min-height: 96px; padding: 12px 14px; font: 400 16px/1.5 var(--font-text); color: var(--ink); background: var(--bg); border: 1px solid var(--line-strong); border-radius: var(--r-sm); resize: vertical; }
 .text-sekce { max-width: 64ch; display: grid; gap: var(--s-5); }
 .text-sekce h2 { margin-bottom: var(--s-3); }
@@ -85,7 +86,7 @@ main [data-moment="pinned-chapters"].is-live > .mo-pc__grid { flex: none; }
 <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
 <link rel="modulepreload" href="./assets/moments/moments.js"><link rel="modulepreload" href="./assets/moments/lib.js">
 <link rel="modulepreload" href="./assets/moments/pinned-chapters/moment.js">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Castable", "url": "https://castable.cz/", "description": "Weby na míru pro české firmy: náhled celého webu zdarma, platba až po spuštění.", "telephone": "+420730809234", "email": "josef@castable.cz", "areaServed": {"@type": "Country", "name": "Česko"}, "founder": {"@type": "Person", "name": "Josef Havel"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Castable", "url": "https://castable.cz/", "description": "Weby na míru pro české firmy: náhled celého webu zdarma, platba až po spuštění.", "telephone": "+420730809234", "email": "josef@castable.cz", "areaServed": {"@type": "Country", "name": "Česko"}, "founder": {"@type": "Person", "name": "Josef Havel"}, "address": {"@type": "PostalAddress", "addressLocality": "Libiš", "postalCode": "277 11", "addressRegion": "Středočeský kraj", "addressCountry": "CZ"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Kolik stojí nový web?", "acceptedAnswer": {"@type": "Answer", "text": "Podle toho, co má web umět. Cenu vám řekneme hned, jak se zeptáte. Zaplatíte, až web poběží na vaší doméně a bude se vám líbit."}}, {"@type": "Question", "name": "Co od vás budeme potřebovat?", "acceptedAnswer": {"@type": "Answer", "text": "Pro náhled stačí název firmy a adresa současného webu, nebo obor a město. Texty a fotky vezmeme z vašeho webu a profilů. Ke spuštění pak přístup k doméně nebo hostingu."}}, {"@type": "Question", "name": "Děláte weby i pro můj obor?", "acceptedAnswer": {"@type": "Answer", "text": "Ano. Web postavíme každé firmě, která si řekne: řemeslníkům, obchodům, restauracím, penzionům, stavebním firmám, kancelářím, autoškolám i ordinacím. Pošlete adresu webu, nebo jen obor a město."}}, {"@type": "Question", "name": "Platí se něco předem?", "acceptedAnswer": {"@type": "Answer", "text": "Ne. Náhled je zdarma a zálohu nechceme."}}, {"@type": "Question", "name": "Kde web poběží?", "acceptedAnswer": {"@type": "Answer", "text": "Na vaší doméně a u vašeho hostingu. Web patří vám."}}, {"@type": "Question", "name": "Dají se pak měnit texty a fotky?", "acceptedAnswer": {"@type": "Answer", "text": "Ano. Drobné úpravy, třeba otevírací dobu nebo fotky, uděláme zdarma, a to do dvou pracovních dnů."}}, {"@type": "Question", "name": "Co když se nám náhled nebude líbit?", "acceptedAnswer": {"@type": "Answer", "text": "Napíšete, co změnit, a náhled upravíme. Když se vám nebude líbit ani potom, nic neplatíte."}}]}</script>
 </head>
 <body>
@@ -243,7 +244,9 @@ main [data-moment="pinned-chapters"].is-live > .mo-pc__grid { flex: none; }
         <div class="kontakt span-6 start-7">
           <div class="kontakt__radek"><span class="t-label muted">Telefon a SMS</span><a href="tel:+420730809234" data-konverze="telefon">730 809 234</a></div>
           <div class="kontakt__radek"><span class="t-label muted">E-mail</span><a href="mailto:josef@castable.cz" data-konverze="email">josef@castable.cz</a></div>
-          <p>Weby staví Josef Havel. Telefon zvedá a na <span class="nw">e-maily</span> odpovídá on sám.</p>
+          <div class="kontakt__radek"><span class="t-label muted">Odkud jsme</span><span class="kontakt__misto">Libiš u Neratovic, Středočeský kraj</span></div>
+          <p>Weby staví Josef Havel z Libiše u Neratovic. Telefon zvedá a na <span class="nw">e-maily</span> odpovídá on sám.</p>
+          <p><a class="link" href="https://www.spale.cz/" rel="noopener">Hotový web v provozu: spale.cz</a></p>
           <figure class="obraz" style="aspect-ratio: 580 / 410"><img src="./img/vizitka.webp" srcset="./img/vizitka-m.webp 580w, ./img/vizitka.webp 1160w" sizes="(max-width: 639px) 100vw, 580px" width="1160" height="820" alt="Vizitky Castable: černá s nápisem Castable a bílá se jménem Josef Havel" loading="lazy" decoding="async"></figure>
         </div>
       </div>
@@ -268,7 +271,7 @@ main [data-moment="pinned-chapters"].is-live > .mo-pc__grid { flex: none; }
         </div>
         <div class="span-2 footer__col"><h3>Web</h3><ul><li><a href="./#obory">Pro koho</a></li><li><a href="./#postup">Postup</a></li><li><a href="./#reference">Reference</a></li><li><a href="./#otazky">Otázky</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Ukázky</h3><ul><li><a href="./web-pro-autoskolu/">Web pro autoškolu</a></li><li><a href="./web-pro-ordinaci/">Web pro ordinaci</a></li><li><a href="https://navrhy.castable.cz/ukazka-jizdy/" rel="noopener">Kalendář jízd</a></li><li><a href="https://objednavani.josef-42c.workers.dev/o/ukazka" rel="noopener">Objednání na čas</a></li></ul></div>
-        <div class="span-2 footer__col"><h3>Kontakt</h3><ul><li><a href="tel:+420730809234" data-konverze="telefon">730 809 234</a></li><li><a href="mailto:josef@castable.cz" data-konverze="email">josef@castable.cz</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Kontakt</h3><ul><li><a href="tel:+420730809234" data-konverze="telefon">730 809 234</a></li><li><a href="mailto:josef@castable.cz" data-konverze="email">josef@castable.cz</a></li><li>Libiš u Neratovic, Středočeský kraj</li></ul></div>
       </div>
       <div class="footer__legal">
         <span>&copy; 2026 Castable, Josef Havel</span><a href="./ochrana-udaju/">Ochrana údajů</a>
